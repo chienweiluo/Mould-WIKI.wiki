@@ -1,2 +1,1 @@
-##### Pages(en-US)
-###### 2
+##### Tip: Search US for English version
