@@ -1,5 +1,5 @@
 <details>
-    <summary>**English Version**</summary>
+    <summary><b>English Version<b/></summary>
     <br>
     This is how you dropdown.
     <br><br>
